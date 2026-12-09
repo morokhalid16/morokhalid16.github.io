@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Khalid Moro – Data Engineer – CV</title>
+<meta name="robots" content="noindex">
+<style>
+  @page { size: A4; margin: 0; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { width: 210mm; }
+  body {
+    font-family: "Inter", "Helvetica Neue", Arial, sans-serif;
+    font-size: 9.5pt; line-height: 1.42; color: #1e293b;
+    -webkit-print-color-adjust: exact; print-color-adjust: exact;
+  }
+  a { color: inherit; text-decoration: none; }
+  .page { width: 210mm; height: 297mm; display: grid; grid-template-columns: 1fr 66mm; overflow: hidden; }
+
+  /* Main column */
+  main { padding: 11mm 8mm 9mm 13mm; }
+  header { display: flex; gap: 6mm; align-items: center; margin-bottom: 6mm; }
+  header img { width: 26mm; height: 26mm; border-radius: 50%; object-fit: cover; flex: none; }
+  h1 { font-size: 23pt; line-height: 1.1; color: #0f172a; letter-spacing: -.02em; }
+  .role { font-size: 11.5pt; font-weight: 600; color: #4f46e5; margin-top: 1.2mm; }
+  .stack { font-size: 8.6pt; color: #64748b; margin-top: 1mm; }
+
+  h2 {
+    font-size: 8.6pt; text-transform: uppercase; letter-spacing: .05em; color: #4f46e5;
+    border-bottom: 1.2pt solid #e2e8f0; padding-bottom: 1.4mm; margin: 4.2mm 0 2.6mm;
+  }
+  .summary { color: #334155; }
+
+  .job { margin-bottom: 3.6mm; break-inside: avoid; }
+  .job-head { display: flex; justify-content: space-between; align-items: baseline; gap: 3mm; }
+  .job h3 { font-size: 10.2pt; color: #0f172a; }
+  .date { font-size: 8.4pt; color: #64748b; white-space: nowrap; }
+  .org { font-weight: 600; color: #4f46e5; font-size: 9pt; }
+  .org span { color: #64748b; font-weight: 400; }
+  ul { margin: 1.2mm 0 0 4mm; }
+  li { margin-bottom: .7mm; padding-left: .8mm; }
+  li::marker { color: #94a3b8; }
+  .tags { margin-top: 1.2mm; font-size: 8pt; color: #475569; }
+  .tags b { color: #4f46e5; font-weight: 600; }
+
+  /* Sidebar */
+  aside { background: #f5f6fb; padding: 11mm 7mm 9mm 7mm; border-left: 1pt solid #e2e8f0; }
+  aside h2 { margin-top: 4.5mm; }
+  aside h2:first-child { margin-top: 0; }
+  .contact li { list-style: none; margin: 0 0 1.2mm; padding: 0; word-break: break-word; }
+  .contact ul { margin: 0; }
+  .contact small { display: block; font-size: 7.4pt; text-transform: uppercase; letter-spacing: .04em; color: #94a3b8; }
+  .edu { margin-bottom: 2.6mm; }
+  .edu h3 { font-size: 9.4pt; color: #0f172a; line-height: 1.3; }
+  .edu p { font-size: 8.6pt; color: #475569; }
+  .skill { margin-bottom: 2mm; }
+  .skill h4 { font-size: 8.4pt; color: #0f172a; margin-bottom: .8mm; }
+  .chips { display: flex; flex-wrap: wrap; gap: 1mm; }
+  .chips span { background: #fff; border: .8pt solid #dfe3ee; border-radius: 3mm; padding: .3mm 1.8mm; font-size: 7.8pt; }
+  .lang p { display: flex; justify-content: space-between; margin-bottom: 1mm; }
+  .lang span { color: #64748b; font-size: 8.4pt; }
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <header>
+      <img src="photo.jpg" alt="Khalid Moro">
+      <div>
+        <h1>Khalid Moro</h1>
+        <div class="role">Data Engineer · Software Engineer</div>
+        <div class="stack">Spark · Scala · Python · SQL · Airflow · Control-M · CI/CD</div>
+      </div>
+    </header>
+
+    <h2>Profile</h2>
+    <p class="summary">
+      Data engineer with a background in banking and payments (Natixis, Société Générale,
+      Crédit Mutuel Arkéa, Score &amp; Secure Payment). I build and run production data pipelines
+      with Spark, Python and SQL, automate them with Airflow and Control-M, and ship them with
+      CI/CD and code-quality tooling. Engineering degree from IMT Atlantique, with a double
+      curriculum in data science and digital platforms.
+    </p>
+
+    <h2>Experience</h2>
+
+    <div class="job">
+      <div class="job-head"><h3>Data Engineer – P&amp;L Explanation</h3><span class="date">Jan 2023 – present</span></div>
+      <div class="org">Natixis</div>
+      <ul>
+        <li>Design, build and monitor new features of the Spark application used for P&amp;L explanation.</li>
+        <li>Investigate and resolve production incidents as part of application support.</li>
+        <li>Automate data-processing jobs with Control-M.</li>
+        <li>Apply CI/CD practices and track code quality with SonarQube.</li>
+      </ul>
+    </div>
+
+    <div class="job">
+      <div class="job-head"><h3>Data Engineer / Software Engineer</h3><span class="date">Jan 2022 – Dec 2022</span></div>
+      <div class="org">Score &amp; Secure Payment (SSP)</div>
+      <ul>
+        <li>Built data pipelines in Python and SQL, scheduled and automated with Airflow and Bash.</li>
+        <li>Designed fraud-detection models that score payment transactions.</li>
+        <li>Defined KPIs with Tableau to monitor and reduce the risk of non-payment.</li>
+        <li>Automated deployments with Docker and Jenkins.</li>
+      </ul>
+    </div>
+
+    <div class="job">
+      <div class="job-head"><h3>Data Scientist</h3><span class="date">May 2021 – Nov 2021</span></div>
+      <div class="org">Société Générale</div>
+      <ul>
+        <li>Reviewed the research literature on algorithmic fairness.</li>
+        <li>Developed a tool to measure and track the fairness of machine-learning models.</li>
+        <li>Integrated it following software-engineering practices (Git, Jira, Jenkins).</li>
+      </ul>
+    </div>
+
+    <div class="job">
+      <div class="job-head"><h3>Data Engineer</h3><span class="date">May 2020 – Sep 2020</span></div>
+      <div class="org">Crédit Mutuel Arkéa</div>
+      <ul>
+        <li>Designed and upgraded pipelines extracting and transforming financial, ESG and regulatory data from the group's asset-management partners.</li>
+        <li>Automated manual tasks end to end: reports and statistical studies.</li>
+        <li>Documented and presented the results to the team.</li>
+      </ul>
+    </div>
+
+    <div class="job">
+      <div class="job-head"><h3>Python Developer</h3><span class="date">Feb 2019 – Mar 2019</span></div>
+      <div class="org">Weelite</div>
+      <ul>
+        <li>Gathered customer needs and designed an electronic archiving solution.</li>
+        <li>Implemented it as a Flask API, with unit tests and deployment.</li>
+      </ul>
+    </div>
+
+    <div class="job">
+      <div class="job-head"><h3>Communications Manager</h3><span class="date">Sep 2018 – Aug 2020</span></div>
+      <div class="org">Atlantique Sans Frontières</div>
+      <ul>
+        <li>Organising team of a humanitarian trip to Côte d'Ivoire; ran social media and meetings.</li>
+      </ul>
+    </div>
+  </main>
+
+  <aside>
+    <section class="contact">
+      <h2>Contact</h2>
+      <ul>
+        <li><small>Email</small><a href="mailto:morokhalid16@gmail.com">morokhalid16@gmail.com</a></li>
+        <li id="phone-row" hidden><small>Phone</small><span id="phone"></span></li>
+        <li><small>Location</small>Montreuil (Paris area), France</li>
+        <li><small>Portfolio</small><a href="https://morokhalid16.github.io/">morokhalid16.github.io</a></li>
+        <li><small>LinkedIn</small><a href="https://www.linkedin.com/in/khalid-moro-51b431153/">in/khalid-moro-51b431153</a></li>
+        <li><small>GitHub</small><a href="https://github.com/morokhalid16">github.com/morokhalid16</a></li>
+      </ul>
+    </section>
+
+    <h2>Education</h2>
+    <div class="edu">
+      <h3>Engineering degree (Master's level)</h3>
+      <p><b>IMT Atlantique</b> (ex Télécom Bretagne)<br>2018 – 2021</p>
+      <p>Double curriculum: data science and digital platforms. Admission through the Mines-Ponts competitive exam.</p>
+    </div>
+    <div class="edu">
+      <h3>Classes préparatoires (CPGE)</h3>
+      <p><b>CPGE Reda Slaoui</b>, Agadir, Morocco<br>2015 – 2017</p>
+      <p>Intensive mathematics, physics and engineering sciences.</p>
+    </div>
+
+    <h2>Skills</h2>
+    <div class="skill"><h4>Languages</h4><div class="chips"><span>Python</span><span>Scala</span><span>SQL</span><span>Java</span><span>C++</span><span>Bash</span></div></div>
+    <div class="skill"><h4>Big data &amp; orchestration</h4><div class="chips"><span>Spark</span><span>Kafka</span><span>Hadoop</span><span>Hive</span><span>Airflow</span><span>Control-M</span></div></div>
+    <div class="skill"><h4>DevOps &amp; quality</h4><div class="chips"><span>Git</span><span>Docker</span><span>Jenkins</span><span>XL Release / Deploy</span><span>SonarQube</span></div></div>
+    <div class="skill"><h4>Data science &amp; BI</h4><div class="chips"><span>Machine learning</span><span>Deep learning</span><span>Tableau</span><span>Power BI</span></div></div>
+    <div class="skill"><h4>Cloud</h4><div class="chips"><span>AWS</span><span>GCP</span><span>IBM Cloud</span></div></div>
+    <div class="skill"><h4>Ways of working</h4><div class="chips"><span>Agile / Jira</span><span>Project management</span></div></div>
+
+    <h2>Languages</h2>
+    <div class="lang">
+      <p>English <span>Fluent · IELTS 8/9</span></p>
+      <p>French <span>Bilingual</span></p>
+      <p>Arabic <span>Bilingual</span></p>
+    </div>
+  </aside>
+</div>
+</body>
+</html>
